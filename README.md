@@ -27,6 +27,10 @@ Nothing has been tested in game yet. See "To check in game" in DOCS.md.
 ## Discord log
 Channel `smuggling`: `set rsg_webhook_smuggling "https://discord.com/api/webhooks/..."` in server.cfg (or the default `set rsg_webhook`). Logged: orders and refunds, planes, crates, sales and the staff command (`Config.LogOrders`, `LogFlights`, `LogCrates`, `LogSales`, `LogAdmin`).
 
+## 1.0.1: fixes
+- When a second plane comes, the plane and crates of the first drop no longer vanish for a moment.
+- Unused code is gone.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store

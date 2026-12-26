@@ -25,7 +25,6 @@ h1{font-size:18px;flex:1}
 .what span{color:var(--muted);font-size:12px}
 .pay{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
 .small{color:var(--muted);font-size:12px}
-.muted{color:var(--muted);font-size:12px;text-align:center}
 .note{color:var(--muted);line-height:1.4}
 .toast{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);padding:10px 16px;border-radius:12px;background:#b84800;color:#fff;font-weight:600;max-width:90%;width:max-content;text-align:center}
 

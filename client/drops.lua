@@ -35,10 +35,17 @@ function Smug.clearDrops()
 end
 
 RegisterNetEvent('rsg-smuggling:client:drops', function(list)
-    Smug.clearDrops()
-    for _, d in ipairs(list or {}) do
-        d.t0, d.plan = GetGameTimer() - d.elapsed, Flight.plan(d.place)
-        drops[d.id] = d
+    -- Every new drop sends the whole list. What is on the screen already stays, so that it does not vanish for a moment.
+    local new = {}
+    for _, d in ipairs(list or {}) do new[d.id] = d end
+    local old = {}
+    for id, d in pairs(drops) do if not new[id] or new[id].mine ~= d.mine then old[#old + 1] = d end end
+    for _, d in ipairs(old) do forgetDrop(d) end
+    for id, d in pairs(new) do
+        if not drops[id] then
+            d.t0, d.plan = GetGameTimer() - d.elapsed, Flight.plan(d.place)
+            drops[id] = d
+        end
     end
 end)
 RegisterNetEvent('rsg-smuggling:client:gone', function(id, n)

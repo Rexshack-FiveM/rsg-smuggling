@@ -44,7 +44,6 @@ function S.officer(src)
     if jobOf(src) ~= Config.Police.job then return false end
     return not started('rsg-police') or exports['rsg-police']:IsOnDuty(src) == true
 end
-function S.isBlocked(src) return blocked[jobOf(src)] == true end
 function S.enoughPolice()
     if Config.MinPolice <= 0 then return true end
     local n = 0

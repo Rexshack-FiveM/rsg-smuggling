@@ -48,3 +48,7 @@ Tested outside the game: the server files with the real rsg-inventory, rsg-gangs
 
 ## Languages
 `locales/`: en, de, el, es, fr, ja, nl, pl, pt-br, ro (`setr rsg_locale`).
+
+## 1.0.1: fixes
+- When a second plane comes, the plane and crates of the first drop no longer vanish for a moment.
+- Unused code is gone.
