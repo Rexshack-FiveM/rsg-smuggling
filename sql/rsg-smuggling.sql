@@ -1,0 +1,2 @@
+-- rsg-smuggling creates this table by itself (Config.AutoDatabase). Import it by hand only when that is off.
+CREATE TABLE IF NOT EXISTS rsg_smuggling (id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY, citizenid VARCHAR(20) NOT NULL, gang INT UNSIGNED NOT NULL DEFAULT 0, kind VARCHAR(20) NOT NULL, paid INT UNSIGNED NOT NULL DEFAULT 0, source VARCHAR(8) NOT NULL DEFAULT 'cash', state VARCHAR(10) NOT NULL DEFAULT 'ordered', created INT UNSIGNED NOT NULL, KEY created (created));
